@@ -3,7 +3,7 @@ import veritaslogo from "../assets/veritaslogi.png";
 export default function Header() {
   return (
     <header className="fixed top-4 left-0 right-0 z-50 flex justify-center px-4">
-      <div className="w-full max-w-screen-xl mx-auto flex items-center justify-between rounded-full bg-white/80 backdrop-blur-md shadow-lg border border-gray-200/60 md:px-12 md:py-5 px-4 py-3">
+      <div className="w-full max-w-screen-xl mx-auto flex items-center justify-between rounded-full bg-white/80 backdrop-blur-md shadow-lg border border-gray-200/60 md:px-8 md:py-4 px-4 py-3">
 
         {/* Logo + Brand */}
         <a href="/" className="flex items-center gap-2.5 group shrink-0">
