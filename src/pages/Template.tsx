@@ -1,18 +1,22 @@
-// This is just a sample for template (Copy paste for purpose)
-
 import Header from '../components/Header';
 
-export default function Template() {
-    return (
-        <>
-            {/* Box */}
-            <main className='border border-blue flex flex-col items-center justify-start w-full h-auto'>
-                <div className=""></div>
-                
-                {/* Main Container (add min-h-screen for minimum. or h-auto instead)*/}
-                <div className="container border border-blue">Hello</div>
-            </main>
+export default function Home() {
+  return (
+    <main className="min-h-screen bg-gray-100 border border-red-600">
+      <Header />
 
-        </>
-    );
+      {/* Space for the fixed header */}
+      <div className="md:pt-30">
+
+        {/* Main Content Container */}
+        <div className="container mx-auto px-4 border border-blue-600">
+          Hello
+        </div>
+
+        <div className="container mx-auto px-4 border border-green-600">
+          Hello Again
+        </div>
+      </div>
+    </main>
+  );
 }
