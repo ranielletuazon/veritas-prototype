@@ -1,6 +1,6 @@
 // This is just a sample for template (Copy paste for purpose)
 
-import Header from '../assets/Header';
+import Header from '../components/Header';
 
 export default function Template() {
     return (
